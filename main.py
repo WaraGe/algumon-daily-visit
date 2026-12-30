@@ -179,7 +179,6 @@ def collect_diagnostics(page, status=None, cookie_stats=None):
             "attention required",
             "access denied",
             "접속이 차단",
-            "captcha",
             "verify you are human",
             "too many requests",
         ) if k in lower or k in title.lower()
